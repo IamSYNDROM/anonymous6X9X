@@ -1,0 +1,50 @@
+@media (max-width: 617px) {
+	.portfolio {
+		.portfolio-container {
+			grid-template-columns: 1fr;
+		}
+	}
+}
+
+@media (max-width: 450px) {
+	html {
+		font-size: 50%;
+	}
+
+	.contact {
+		form .input-box input {
+			width: 100%;
+		}
+	}
+}
+
+@media (max-width: 365px) {
+	.home {
+		.home-img {
+			img {
+				width: 90vw;
+				// padding-left: 0 ;
+			}
+		}
+	}
+
+	.about {
+		.about-img {
+			img {
+				width: 90vw;
+			}
+		}
+	}
+
+	.footer {
+		flex-direction: column-reverse;
+
+		.footer-text {
+			padding-top: 3rem;
+
+			p {
+				text-align: center;
+			}
+		}
+	}
+}
